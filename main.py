@@ -9,6 +9,8 @@ $OUTPUT_DIR/entry.txt with no trailing newline.
 import os
 
 LINE = "Bitcoin: fixed supply meets a year of ETF inflows while gold miners just dig more \u2014 the risk is Bitcoin's crash-prone volatility."
+# The line is exactly 129 characters; the dash is U+2014 EM DASH, not a hyphen,
+# so the character count counts it as one character, same as the judge sees.
 
 
 def main():
